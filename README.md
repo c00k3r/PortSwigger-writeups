@@ -88,6 +88,7 @@ Tools and technologies used throughout this journey may include:
 * Python
 * Linux
 * Command-line utilities
+* PHP Scripts for file upload Vulnerabilities
 
 ## Learning Objectives
 
