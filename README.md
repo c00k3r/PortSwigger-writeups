@@ -105,7 +105,7 @@ Lab solutions and writeups will be added progressively as I work through the Web
 
 | Category                       | Status      |
 | ------------------------------ | ----------- |
-| SQL Injection                  | In Progress |
+| SQL Injection                  | Completed |
 | Cross-Site Scripting           | In Progress |
 | Authentication                 | In Progress |
 | Access Control                 | In Progress |
