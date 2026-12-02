@@ -108,7 +108,7 @@ Lab solutions and writeups will be added progressively as I work through the Web
 | ------------------------------ | ----------- |
 | SQL Injection                  | Completed |
 | Cross-Site Scripting           | In Progress |
-| Authentication                 | In Progress |
+| Authentication                 | Completed |
 | Access Control                 | In Progress |
 | Server-Side Request Forgery    | Completed   |
 | XML External Entity Injection  | Completed   |
